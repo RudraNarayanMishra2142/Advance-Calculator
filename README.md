@@ -38,15 +38,12 @@ A stunning, modern web-based calculator featuring glassmorphism design, smooth a
 - **DEL (Delete)** - Remove last digit
 - **Full Keyboard Support** - Use your keyboard for faster input
 
-## 🚀 Demo
-
-[Live Demo](#) <!-- Add your GitHub Pages link here -->
 
 ## 📦 Installation
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/advanced-calculator.git
+git clone https://github.com/RudraNarayanMishra2142/advanced-calculator.git
 ```
 
 2. Navigate to the project directory:
@@ -176,14 +173,6 @@ Rudra Narayan Mishra
 
 - Inspired by modern glassmorphism design trends
 - Built with passion for clean, functional UI/UX
-
-## 📸 Screenshots
-
-### Desktop View
-<!-- Add screenshot here -->
-
-### Mobile View
-<!-- Add screenshot here -->
 
 ---
 
